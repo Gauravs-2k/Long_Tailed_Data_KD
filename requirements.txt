@@ -90,7 +90,7 @@ platformdirs @ file:///home/conda/feedstock_root/build_artifacts/platformdirs_17
 pooch==1.8.2
 proglog==0.1.10
 prompt_toolkit @ file:///home/conda/feedstock_root/build_artifacts/prompt-toolkit_1718047967974/work
-protobuf==4.25.5
+protobuf==5.29.6
 psutil @ file:///opt/conda/conda-bld/psutil_1656431268089/work
 ptyprocess @ file:///home/conda/feedstock_root/build_artifacts/ptyprocess_1609419310487/work/dist/ptyprocess-0.7.0-py2.py3-none-any.whl
 pure_eval @ file:///home/conda/feedstock_root/build_artifacts/pure_eval_1721585709575/work
